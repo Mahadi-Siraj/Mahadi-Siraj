@@ -19,7 +19,7 @@
 
 A Dynamic Island, Control Centre, launcher and liquid-glass widgets for Windows 10/11, in one free app.
 
-- **Featherweight:** about 60 MB RAM and about 0.1 % CPU at idle. Native WPF on .NET 8, no Electron, no third-party packages.
+- **Featherweight:** about 60 MB RAM and about 0.1 % CPU at idle. Native WPF on .NET 10, no Electron, no third-party packages.
 - **Private by design:** zero telemetry, zero network connections by default, and every optional online request is shown in a ledger.
 - **No hacks:** per-user install, no admin rights, no DLL injection, no system-file patching.
 - **Open source:** GPL-3.0, 322 unit tests, CI on every push and automatic releases through GitHub Actions.
@@ -32,7 +32,7 @@ A Dynamic Island, Control Centre, launcher and liquid-glass widgets for Windows 
 ## 🛠️ Tech I work with
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)

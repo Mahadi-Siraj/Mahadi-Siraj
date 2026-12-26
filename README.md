@@ -17,7 +17,7 @@
 
 ### 🏝️ [WinOrbit](https://github.com/Mahadi-Siraj/WinOrbit)
 
-A Dynamic Island, liquid-glass widgets, full-screen lyrics, a day dashboard, a dock and a launcher for Windows 10/11, in one free app. **[Watch 3.0 (58 seconds)](https://youtube.com/shorts/RynvXQpv5sQ)**
+A Dynamic Island, liquid-glass widgets, full-screen lyrics, a day dashboard, a dock and a launcher for Windows 10/11, in one free app. **[Watch 3.0 (58 seconds)](https://youtube.com/shorts/y_mH75sHQvM)**
 
 - **Featherweight:** a 10 MB installer, about 105 MB of memory and under 0.1 % CPU at idle with the default settings. Native WPF on .NET 10, no Electron, no third-party packages.
 - **Private by design:** zero telemetry, zero network connections by default, and every optional online request is shown in a ledger.
